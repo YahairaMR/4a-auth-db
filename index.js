@@ -17,21 +17,20 @@ app.listen(PORT, () => {
     connectToMongoDB()
 })
 
-
 /* 
 git notes
-Setting up a new Git Repository:
+Setting up a new Remote Git Repository:
 1. First, create a new repository on GitHub
 
 2. Inside your local project, run the following commands:
     git init - set up your local project as a git project
-    git add . - begin tracking our files to be committed (stating your changes)
+    git add . - begin tracking our files to be committed (staging your changes)
     git commit -m "Your message" - creating a snapshot of your currently staged changes to put on github
-    git remote add origin your-github_repo_link - tell git to connect to your local repository to the remote repository you created on github
-    git push -u origin master/main - get your committed changes from your local respository to your remote repository on github
+    git remote add origin your_github_repo_link - tell git to connect to your local repository to the remote repository you created on github
+    git push -u origin master/main - get your committed changes from your local repository to your remote repository on github
 
 3. For all future changes, you only need the following commands:
     git add .
     git commit -m "Your message"
-    git push 
+    git push
 */
